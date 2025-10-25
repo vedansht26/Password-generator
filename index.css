@@ -1,0 +1,71 @@
+body{
+    
+    background-color:#1F2937;
+}
+
+.tittle{
+    margin: 115px 144px 10px 52px ;
+    font-family: 'Karla', sans-serif;
+    font-weight: 800px;
+    line-height: 40px;
+}
+#gen{
+color: #4ADF86;
+}
+#ran{
+color: #FFFFFF;
+}
+h2{
+    margin-left:52px;
+    color: #D5D4D8;
+    font-family: 'Inter', sans-serif;
+    font-weight: 100px;
+    text-align: left;
+}
+#clr{
+    width: 77px; 
+    height: 30px;
+    text-align: center;
+    margin-top:auto;
+    margin-left:15px ;
+    margin-bottom: 5px;
+    background: #10B981;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-weight:500px;
+    border-radius: 5px;
+}
+
+
+.password{
+    display: flex;
+    justify-content:left;
+    text-align: center;
+
+}
+
+#pass1,#pass2{
+    padding:4px 8px;
+    width: 211px;
+    height: 39px;
+    background-color: #273549;
+    margin-top: 74px;
+    margin-left: 52px;
+    margin-bottom: auto;
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+    color: #55F991;
+}
+#btn{
+    background: #10B981;
+    color: #FFFFFF;
+    padding: 9px 15px;
+    margin-left: 52px;
+    margin-right: 307px;
+    margin-top: 51px;
+    width: 189px;
+    height: 42px;
+    font-family: 'Inter', sans-serif;
+    font-weight:500px;
+    border-radius: 10px;
+}
